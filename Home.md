@@ -1,2 +1,2 @@
 Welcome to the kevinchen202008-cmyk.github.io wiki!
-https://kevinchen202008-cmyk.github.io/
+[kevin_chen.github.com](https://github.com/kevinchen202008-cmyk/kevin_chen.github.com)
